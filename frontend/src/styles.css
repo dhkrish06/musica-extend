@@ -1,0 +1,210 @@
+/* frontend/src/styles.css - improved UI */
+:root {
+    --bg: #071129;
+    --card: rgba(255, 255, 255, 0.03);
+    --muted: #94a3b8;
+    --accent: #7c3aed;
+    --accent-2: #06b6d4;
+    --white: #e6eef8;
+    --glass: rgba(255, 255, 255, 0.02);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: linear-gradient(180deg, #041022 0%, #02101a 100%);
+    color: var(--white);
+    -webkit-font-smoothing: antialiased;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 28px;
+    background: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.6px;
+    color: var(--white);
+}
+
+.navbar nav a {
+    margin-left: 12px;
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.navbar nav a:hover {
+    color: var(--white);
+}
+
+.btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: var(--white);
+    cursor: pointer;
+}
+
+.btn.small {
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+.btn.primary {
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    border: none;
+    color: white;
+}
+
+.btn.secondary {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.container {
+    max-width: 980px;
+    margin: 28px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    box-shadow: 0 8px 30px rgba(1, 6, 19, 0.6);
+}
+
+.title {
+    margin: 0 0 14px 0;
+    font-size: 26px;
+    color: var(--white);
+}
+
+.uploader {
+    padding: 16px;
+    border-radius: 10px;
+    background: var(--glass);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fileLabel {
+    color: var(--muted);
+    font-size: 14px;
+    display: block;
+}
+
+input[type="file"] {
+    margin-top: 8px;
+    color: var(--white);
+}
+
+.status {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* Previews */
+.previews {
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.previewCard {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 12px;
+    border-radius: 8px;
+    min-width: 260px;
+}
+
+.previewCard h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: var(--white);
+}
+
+audio {
+    width: 100%;
+    outline: none;
+}
+
+/* track list */
+.myTracks {
+    margin-top: 26px;
+}
+
+.trackCard {
+    background: rgba(255, 255, 255, 0.015);
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.trackCardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.trackCardBody {
+    margin-top: 8px;
+    color: var(--white);
+}
+
+/* Login/Signup form */
+.formBox {
+    max-width: 420px;
+    margin: 28px auto;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.formBox input {
+    width: 100%;
+    padding: 10px 12px;
+    margin: 8px 0;
+    background: rgba(255, 255, 255, 0.01);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    color: var(--white);
+    border-radius: 6px;
+}
+
+.formBox button {
+    width: 100%;
+    margin-top: 6px;
+}
+
+/* utility */
+.trackRow {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-top: 1px dashed rgba(255, 255, 255, 0.02);
+    color: var(--muted);
+}
+
+/* small-screen tweaks */
+@media (max-width: 720px) {
+    .container {
+        margin: 14px;
+        padding: 12px;
+    }
+
+    .previews {
+        flex-direction: column;
+    }
+}

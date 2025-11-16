@@ -1,0 +1,16 @@
+# Node
+node_modules/
+
+# Python
+venv/
+__pycache__/
+
+# Builds
+frontend/build/
+backend/__pycache__/
+
+# Audio uploads
+backend/uploads/
+
+# Environment variables
+*.env
